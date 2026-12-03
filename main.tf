@@ -32,6 +32,7 @@ resource "oci_identity_policy" "lacework_policy" {
   statements = [
     # Keep alphabetical order to avoid duplicates
     "Allow group '${module.lacework_oci_credentials.group_name}' to inspect authentication-policies in tenancy",
+    "Allow group '${module.lacework_oci_credentials.group_name}' to inspect capture-filters in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to inspect cloud-guard-config in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to inspect compartments in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to inspect domains in tenancy",
