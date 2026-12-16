@@ -59,6 +59,8 @@ resource "oci_identity_policy" "lacework_policy" {
     "Allow group '${module.lacework_oci_credentials.group_name}' to inspect volumes in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to read buckets in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to read cloudevents-rules in tenancy",
+    "Allow group '${module.lacework_oci_credentials.group_name}' to read cluster-family in tenancy",
+    "Allow group '${module.lacework_oci_credentials.group_name}' to read cluster-virtualnode-pools in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to read compute-clusters in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to read instances in tenancy",
     "Allow group '${module.lacework_oci_credentials.group_name}' to read keys in tenancy",
